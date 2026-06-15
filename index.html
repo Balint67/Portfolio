@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mészáros Bálint | Portfolio</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+<header class="hero">
+    <div class="glass">
+        <h1>Mészáros Bálint</h1>
+        <p>Full-Stack Developer | Student | Remote Freelancer</p>
+        <button onclick="scrollToSection()">View My Work</button>
+    </div>
+</header>
+
+<section class="container" id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a 20-year-old student from Hungary. I specialize in full-stack web development
+            and I am available for remote work worldwide.
+        </p>
+    </div>
+</section>
+
+<section class="container">
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>Frontend Development (HTML, CSS, JavaScript)</li>
+            <li>Backend Development (server-side logic, APIs, databases)</li>
+            <li>Responsive Web Design</li>
+            <li>AI-assisted workflows (copywriting, translation, automation)</li>
+            <li>Problem Solving & Software Logic</li>
+        </ul>
+    </div>
+</section>
+
+<section class="container">
+    <div class="card">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-image" onclick="openImage('shop.png')">
+                    <img src="shop.png" alt="Project screenshot">
+                </div>
+                <h3>Fitness & Gym Website</h3>
+                <p>
+                    A web application designed for fitness services, including appointment booking,
+                    BMI calculator, and product showcase.
+                </p>
+                <p>Try out my website: <a href="https://balint67.github.io/Vizsga/index.html">https://balint67.github.io/Vizsga/index.html</a></p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: _______________________</p>
+        <p>Phone: _______________________</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mészáros Bálint. All rights reserved.</p>
+</footer>
+
+<script src="index.js"></script>
+<div id="imageModal" class="modal" onclick="closeImage()">
+    <img id="modalImg" src="" alt="Full preview">
+</div>
+</body>
+</html>
